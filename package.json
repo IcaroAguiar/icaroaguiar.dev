@@ -35,5 +35,11 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "typescript": "^5.9.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "svgo>css-select": "^7.0.0",
+      "css-select@^7.0.0>domutils": ">=4.1.0"
+    }
   }
 }
